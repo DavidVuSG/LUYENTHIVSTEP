@@ -36,6 +36,7 @@ B2 = **trung bình 4 kỹ năng ≥ 6.0** (thang VSTEP.3-5: 4.0–5.5 B1 · 6.0�
 
 - [ ] **CN 27/12** — Đề thử #1 (đo đầu vào)
 - [ ] **15/01** — Chốt 2–3 trường thi ở TP.HCM; kiểm tra trường đã công bố đề án theo quy chế mới (Thông tư 09/2026) và lịch thi tháng 3
+  - ĐH Văn Lang: thi trên máy tính, cơ sở 1 (45 Nguyễn Khắc Nhu); lệ phí thí sinh tự do 2.000.000đ; hạn đăng ký thường khoảng 12 ngày trước ngày thi. Lịch 2027 chưa công bố (kiểm tra 18/12/2026) → theo dõi tại [ktta.vlu.edu.vn](https://ktta.vlu.edu.vn)
 - [ ] **CN 31/01** — Đề thử #2
 - [ ] **05/02–10/02** — Tết (mùng 1 = 06/02): chế độ nhẹ
 - [ ] **CN 21/02** — Đề thử #3 → **GO / NO-GO**
