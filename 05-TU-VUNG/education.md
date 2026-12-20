@@ -22,6 +22,14 @@ chu-de: education
 | **improve the resources and facilities** | nâng cấp tài liệu và cơ sở vật chất | The university should **improve the resources and facilities** instead of moving the room. | Trường nên nâng cấp tài liệu và cơ sở vật chất thay vì dời phòng. |
 | **big enough to incorporate …** | đủ rộng để gộp thêm … | The main library is **big enough to incorporate** the self-access room. | Thư viện chính đủ rộng để gộp thêm phòng tự học. |
 | **timetable a teacher outside class hours** | xếp lịch giáo viên trực ngoài giờ học | The biggest problem is **timetabling a teacher outside class hours**. | Vấn đề lớn nhất là sắp xếp giáo viên trực ngoài giờ học. |
+| **meet the requirements for a major** | đáp ứng yêu cầu của chuyên ngành | She asked what courses she needed to **meet the requirements for a major**. | Cô ấy hỏi cần học những môn nào để đáp ứng yêu cầu chuyên ngành. |
+| **maintain over a "B" average** | duy trì điểm trung bình trên mức B | To enter the honors program, students must **maintain over a "B" average**. | Để vào chương trình danh dự, sinh viên phải giữ điểm trung bình trên B. |
+| **be qualified for a prestigious program** | đủ điều kiện vào chương trình danh giá | Not many students **are qualified for** such a **prestigious program**. | Không nhiều sinh viên đủ điều kiện vào một chương trình danh giá như vậy. |
+| **be realistic in your expectations** | thực tế với kỳ vọng của mình | Planning courses early helps students **be realistic in their expectations**. | Lập kế hoạch môn học sớm giúp sinh viên thực tế với kỳ vọng của mình. |
+| **be off-limits until …** | bị cấm vào cho đến khi … | That wing of the building **is off-limits until** the paint dries. | Khu đó của tòa nhà bị cấm vào cho đến khi sơn khô. |
+| **look rundown / do a world of good** | trông xuống cấp / mang lại lợi ích lớn | The club offices **have been looking rundown**, so repainting will **do them a world of good**. | Văn phòng câu lạc bộ trông xuống cấp rồi, nên sơn lại sẽ rất có ích. |
+| **grow too big for a room** | đông quá so với căn phòng | Our debate club **has grown too big for** that small meeting room. | Câu lạc bộ tranh biện của chúng tôi đã quá đông so với phòng họp nhỏ đó. |
+| **could use another week to prepare** | rất cần thêm một tuần để chuẩn bị | To be honest, I **could use another week to prepare** for my speech. | Thật lòng mà nói, tôi rất cần thêm một tuần để chuẩn bị bài nói. |
 
 ## 2. Câu mẫu dễ thuộc (đọc to mỗi ngày — dùng được cho Speaking / Writing)
 
@@ -33,6 +41,10 @@ chu-de: education
    **VI:** Nhiều trường đại học gặp khó khăn khi xếp lịch giáo viên trực ngoài giờ học để giám sát tốt.
 4. **EN:** In my opinion, combining theory with real projects helps students **obtain practical experience** and **overcome the language barrier**.
    **VI:** Theo tôi, kết hợp lý thuyết với dự án thực tế giúp sinh viên tích lũy kinh nghiệm và vượt qua rào cản ngôn ngữ.
+5. **EN:** Because not many learners **are qualified for** the honors program, students need to **maintain over a "B" average** and **be realistic in their expectations**.
+   **VI:** Vì không nhiều người đủ điều kiện vào chương trình danh dự, sinh viên cần giữ điểm trung bình trên B và thực tế với kỳ vọng của mình.
+6. **EN:** When school buildings **look rundown**, repainting them in a lighter color can **do them a world of good** and improve the atmosphere.
+   **VI:** Khi tòa nhà trường học trông xuống cấp, sơn lại màu sáng hơn sẽ rất có ích và cải thiện không khí học tập.
 
 ## 3. Ý tưởng có sẵn (dùng lại cho Task 2 / Part 3)
 
