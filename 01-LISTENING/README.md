@@ -55,7 +55,26 @@ Chỉ làm đề rồi dò đáp án sẽ dễ bị kẹt ở B1. Mỗi buổi l
 2. **Bắt từ chuyển hướng (pivot words):** Khi nghe *but, actually, however, instead, originally, I thought…* → tập trung ngay vào vế sau vì vế trước thường là bẫy.
 3. **Lỡ câu thì cắt lỗ ngay:** Audio chỉ phát **1 lần**. Nếu lỡ câu 14, khoanh đại ngay và chuyển mắt sang câu 15 để không mất chuỗi 3–4 câu liên tiếp.
 
-## 6. Tài liệu
+## 6. Cách take note khi thi Listening
+
+> **Nguyên tắc vàng:** **Tai ưu tiên số 1, bút số 2.** Không chép cả câu — chỉ ghi **1–3 từ khóa + ký hiệu** để giữ số liệu, tên người và điểm đổi ý. Nếu đang viết mà bị hụt câu sau → **dừng viết ngay**.
+
+- **Part 1 (thông báo ngắn):** Chỉ ghi số, giờ, ngày, giá và **gạch bỏ ngay** khi người nói đính chính (ví dụ: `~~5:15~~ → 4:45`, `~~W~~ ~~F~~ Thu ✓`).
+- **Part 2 (hội thoại 4 câu):** Ghi dọc theo số câu (`13 / 14 / 15 / 16`), mỗi câu 2–3 từ khóa. Nếu bài nhắc nhiều tên người → tách nhanh theo tên (`Simon = mech`, `Liz = staff`, `Sarah = food`).
+- **Part 3 (bài giảng 5 câu):** Trong lúc nghỉ, viết sẵn 5 dòng số câu + nhãn ngắn (`21 main`, `22 cause`, `23 ex`, `24 prob`, `25 attit`) vì câu hỏi đi **đúng trình tự bài nói**. Ghi ý chính vào đúng dòng và đánh dấu **`✗`** các phương án bị phủ định để loại ngay trên màn hình.
+
+**Ký hiệu viết nhanh:**
+
+| Ký hiệu | Ý nghĩa | Ví dụ |
+|---|---|---|
+| `~~chữ~~` | Bị đổi ý / loại bỏ | `~~7:15~~ → 8:15` |
+| `→` | Dẫn tới / đổi sang | `trees → ↑ wildlife` |
+| `✓` / `✗` | Đúng, đồng ý / Sai, không phải lý do | `✗ cost, ✓ time` |
+| `↑` / `↓` | Tăng, nhiều hơn / Giảm, ít hơn | `↑ visitors → expand` |
+| `=` / `≠` | Là, phụ trách / Trái ngược (`but`) | `Sarah = food` |
+| `b/c`, `w/`, `w/o`, `prob`, `ex` | Because, with, without, problem, example | `prob: w/o teacher` |
+
+## 7. Tài liệu
 
 - **Luyện đề VSTEP:** VSTEP Owl — [Luyện nghe](https://vstepowl.com/listening/) · [Nghe chép chính tả](https://vstepowl.com/luyen-nghe-chep-chinh-ta/)
 - **Nghe hằng ngày (15 phút/ngày, B1–B2):**
@@ -63,6 +82,6 @@ Chỉ làm đề rồi dò đáp án sẽ dễ bị kẹt ở B1. Mỗi buổi l
   - [VOA Learning English](https://learningenglish.voanews.com/) (giọng rõ, từ vựng tin tức/đời sống)
   - [TED-Ed](https://ed.ted.com/) (bài nói ngắn 4–5 phút, luyện ý chính và từ nối cho Part 3)
 
-## 7. Lưu bài
+## 8. Lưu bài
 
 Copy `_mau-luyen-nghe.md` → đổi tên `YYYY-MM-DD.md` (ví dụ `2026-12-23.md`).
