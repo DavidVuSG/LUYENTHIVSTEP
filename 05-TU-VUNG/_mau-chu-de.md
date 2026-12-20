@@ -4,18 +4,21 @@ chu-de:
 
 # Chủ đề: …
 
-## Từ / cụm từ
+> Học theo **cụm từ + cả câu hoàn chỉnh** (không học từ đơn lẻ). Khi ôn, đọc to cả câu tiếng Anh 2–3 lần để vừa nhớ nghĩa, vừa quen nhịp nghe/nói.
 
-| Từ / cụm | Nghĩa | Câu ví dụ (tự đặt) | Gặp ở đâu |
+## 1. Cụm từ & câu hoàn chỉnh
+
+| Cụm từ cần nhớ | Nghĩa cụm | Câu hoàn chỉnh (đọc to) | Nghĩa cả câu |
 |---|---|---|---|
 | | | | |
 
-## Collocation dùng được cho Writing / Speaking
+## 2. Câu mẫu dễ thuộc (dùng ngay cho Speaking / Writing)
 
--
+1. **EN:** …
+   **VI:** …
 
-## Ý tưởng có sẵn (dùng lại cho Task 2 / Part 3)
+## 3. Ý tưởng có sẵn (dùng lại cho Task 2 / Part 3)
 
-- Ưu điểm:
-- Nhược điểm:
-- Ví dụ thực tế:
+- **Ưu điểm:**
+- **Nhược điểm:**
+- **Ví dụ thực tế:**

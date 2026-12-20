@@ -4,35 +4,38 @@ chu-de: education
 
 # Chủ đề: Education (Giáo dục & Tự học)
 
-## Từ / cụm từ
+> Học theo **cụm từ + cả câu hoàn chỉnh** (từ Listening 46). Mỗi lần ôn đọc to cả câu tiếng Anh 2–3 lần để tai quen âm và dùng được ngay cho Speaking/Writing.
 
-| Từ / cụm | Nghĩa | Câu ví dụ (tự đặt) | Gặp ở đâu |
+## 1. Cụm từ & câu hoàn chỉnh
+
+| Cụm từ cần nhớ | Nghĩa cụm | Câu hoàn chỉnh (đọc to) | Nghĩa cả câu |
 |---|---|---|---|
-| **fluency** *(n)* `/ˈfluːənsi/` | sự trôi chảy (ngôn ngữ) | Daily speaking practice helps students build fluency in English. | Listening 46 — P2 Q9 |
-| **language barrier** *(n)* | rào cản ngôn ngữ | She worked abroad without worrying about the language barrier. | Listening 46 — P2 Q9 |
-| **practical experience** *(n)* | kinh nghiệm thực tế | Internships give university students valuable practical experience. | Listening 46 — P2 Q9 |
-| **academic** *(adj)* `/ˌækəˈdemɪk/` | thuộc học thuật, lý thuyết | He prefers the academic side of a project to paperwork. | Listening 46 — P2 Q11 |
-| **variation** *(n)* `/ˌveəriˈeɪʃn/` | sự thay đổi, đổi mới | Group projects provide a welcome variation on the classroom routine. | Listening 46 — P2 Q13 |
-| **routine** *(n)* `/ruːˈtiːn/` | thói quen, nhịp sinh hoạt | A steady study routine makes exam preparation much easier. | Listening 46 — P2 Q13 |
-| **component** *(n)* `/kəmˈpəʊnənt/` | thành phần, phần cấu thành | Listening is a major component of the VSTEP exam. | Listening 46 — P2 Q13 |
-| **supervision** *(n)* `/ˌsuːpəˈvɪʒn/` | sự giám sát, trông coi | Young learners still need teacher supervision during self-study. | Listening 46 — P2 Q13 |
-| **guidance** *(n)* `/ˈɡaɪdns/` | sự hướng dẫn, chỉ dẫn | Students need clear guidance to choose suitable learning activities. | Listening 46 — P2 Q15 |
-| **relocate** *(v)* `/ˌriːləʊˈkeɪt/` | chuyển địa điểm | The university plans to relocate the centre to the main library. | Listening 46 — P2 Q14 |
-| **facility** *(n)* `/fəˈsɪləti/` | cơ sở vật chất, tiện ích | Modern facilities help learners study more effectively. | Listening 46 — P2 Q14 |
-| **incorporate** *(v)* `/ɪnˈkɔːpəreɪt/` | kết hợp, gộp vào | The new library is big enough to incorporate a self-access room. | Listening 46 — P2 Q15 |
-| **timetable** *(v/n)* | xếp lịch / thời khóa biểu | It is hard to timetable a teacher outside normal class hours. | Listening 46 — P2 Q16 |
+| **gain more fluency in English** | nói tiếng Anh trôi chảy hơn | Daily listening and speaking practice helps me **gain more fluency in English**. | Luyện nghe nói mỗi ngày giúp mình nói tiếng Anh trôi chảy hơn. |
+| **worry about the language barrier** | lo lắng về rào cản ngôn ngữ | Because he already spoke Spanish well, he did not **worry about the language barrier**. | Vì đã nói tốt tiếng Tây Ban Nha, anh ấy không lo về rào cản ngôn ngữ. |
+| **obtain practical experience** | tích lũy kinh nghiệm thực tế | Students should join real projects to **obtain practical experience** before graduation. | Sinh viên nên tham gia dự án thực tế để tích lũy kinh nghiệm trước khi tốt nghiệp. |
+| **the academic side of things** | khía cạnh học thuật / lý thuyết | He was more interested in **the academic side of things** than daily paperwork. | Anh ấy hứng thú với mặt lý thuyết hơn là giấy tờ hằng ngày. |
+| **provide a variation on the classroom routine** | tạo sự đổi mới cho nhịp học trên lớp | Students like the centre because it **provides a variation on the classroom routine**. | Sinh viên thích trung tâm vì nó giúp đổi gió khỏi nhịp học trên lớp. |
+| **a major component of the course** | một phần quan trọng của khóa học | Most learners view self-study as **a major component of the course**. | Phần lớn người học xem tự học là một phần quan trọng của khóa học. |
+| **study without teacher supervision** | học không có giáo viên giám sát | Many students find it hard to **study without teacher supervision**. | Nhiều sinh viên thấy khó học khi không có giáo viên giám sát. |
+| **go to a teacher for advice / guidance** | tìm giáo viên xin lời khuyên / hướng dẫn | Learners still need to **go to a teacher for advice** when choosing activities. | Người học vẫn cần hỏi giáo viên để chọn hoạt động phù hợp. |
+| **relocate the centre to the main library** | chuyển trung tâm sang thư viện chính | Some teachers suggested **relocating the centre to the main library**. | Một số giáo viên đề xuất chuyển trung tâm sang thư viện chính. |
+| **improve the resources and facilities** | nâng cấp tài liệu và cơ sở vật chất | The university should **improve the resources and facilities** instead of moving the room. | Trường nên nâng cấp tài liệu và cơ sở vật chất thay vì dời phòng. |
+| **big enough to incorporate …** | đủ rộng để gộp thêm … | The main library is **big enough to incorporate** the self-access room. | Thư viện chính đủ rộng để gộp thêm phòng tự học. |
+| **timetable a teacher outside class hours** | xếp lịch giáo viên trực ngoài giờ học | The biggest problem is **timetabling a teacher outside class hours**. | Vấn đề lớn nhất là sắp xếp giáo viên trực ngoài giờ học. |
 
-## Collocation dùng được cho Writing / Speaking
+## 2. Câu mẫu dễ thuộc (đọc to mỗi ngày — dùng được cho Speaking / Writing)
 
-- **gain fluency in** (a language): đạt được sự trôi chảy trong một ngôn ngữ
-- **overcome a language barrier**: vượt qua rào cản ngôn ngữ
-- **provide a variation on the routine**: tạo sự đổi mới cho nhịp học thường ngày
-- **have access to guidance / resources**: tiếp cận được sự hướng dẫn / tài nguyên
-- **upgrade / improve learning facilities**: nâng cấp cơ sở vật chất học tập
-- **outside normal class hours**: ngoài giờ học chính khóa
+1. **EN:** A good self-study centre **provides a variation on the classroom routine** and helps students **gain more fluency in English**.
+   **VI:** Một trung tâm tự học tốt giúp đổi mới nhịp học trên lớp và giúp sinh viên nói tiếng Anh trôi chảy hơn.
+2. **EN:** Even when schools **improve the resources and facilities**, learners still need to **go to a teacher for advice**.
+   **VI:** Ngay cả khi trường nâng cấp tài liệu và cơ sở vật chất, người học vẫn cần tìm giáo viên để được hướng dẫn.
+3. **EN:** Many universities struggle with **timetabling a teacher outside class hours** to provide proper **supervision**.
+   **VI:** Nhiều trường đại học gặp khó khăn khi xếp lịch giáo viên trực ngoài giờ học để giám sát tốt.
+4. **EN:** In my opinion, combining theory with real projects helps students **obtain practical experience** and **overcome the language barrier**.
+   **VI:** Theo tôi, kết hợp lý thuyết với dự án thực tế giúp sinh viên tích lũy kinh nghiệm và vượt qua rào cản ngôn ngữ.
 
-## Ý tưởng có sẵn (dùng lại cho Task 2 / Part 3)
+## 3. Ý tưởng có sẵn (dùng lại cho Task 2 / Part 3)
 
-- **Ưu điểm của trung tâm tự học (self-study / self-access):** giúp sinh viên chủ động tốc độ học, đổi không khí ngoài lớp truyền thống, tiếp cận máy tính và tài liệu đa dạng.
-- **Nhược điểm / thách thức:** dễ mất tập trung (lướt mạng, kiểm tra email cá nhân), thiếu hướng dẫn trực tiếp từ giáo viên nếu không sắp xếp lịch trực ngoài giờ.
+- **Ưu điểm của trung tâm tự học:** giúp sinh viên chủ động tốc độ học, đổi không khí ngoài lớp truyền thống, tiếp cận máy tính và tài liệu đa dạng.
+- **Nhược điểm / thách thức:** dễ mất tập trung (lướt mạng, kiểm tra email cá nhân), thiếu hướng dẫn trực tiếp nếu khó xếp giáo viên trực ngoài giờ.
 - **Ví dụ thực tế:** Nhiều trường đại học tích hợp khu tự học vào thư viện trung tâm để tận dụng không gian nhưng vẫn cần giáo viên hỗ trợ định hướng bài tập.
