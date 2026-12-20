@@ -27,6 +27,10 @@
 - 1 đề đầy đủ bấm giờ, chữa từng câu sai theo [mẫu](_mau-luyen-doc.md).
 - Lưu 10 từ mới/đề vào [05-TU-VUNG](../05-TU-VUNG/).
 
+## Đọc mỗi ngày (từ vựng + ngữ pháp)
+
+[Chương trình 30 ngày](doc-moi-ngay/README.md): mỗi ngày 1 bài đọc ngắn, 10 cụm từ, 1 điểm ngữ pháp, 5 câu hỏi kiểu VSTEP. 25–30 phút/ngày, bắt đầu 21/12/2026.
+
 ## Tài liệu
 
 - VSTEP Owl: [Luyện đọc](https://vstepowl.com/reading/) · [Phòng luyện đề](https://vstepowl.com/phong-luyen-de-thi/)

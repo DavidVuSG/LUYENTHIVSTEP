@@ -4,6 +4,7 @@ Mục tiêu: VSTEP B2 (trung bình 4 kỹ năng ≥ 6.0), thi tháng 3/2027.
 
 - [Kế hoạch 13 tuần](KE-HOACH-T3-2027.md)
 - [Theo dõi điểm & nhật ký lỗi](theo-doi-diem.md)
+- [Đọc mỗi ngày 30 ngày — từ vựng & ngữ pháp](02-READING/doc-moi-ngay/README.md)
 
 ## Cấu trúc thư mục
 
